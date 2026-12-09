@@ -208,3 +208,7 @@ body.has-player { padding-bottom: 120px; }
 .project h2 { margin: 0; font-size: 24px; line-height: 1.25; }
 .project p { margin: 0; }
 .project .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.project figure a:hover { opacity: 1; }
+.project figure a:hover img { opacity: 0.9; }
+.project .links { font-weight: 600; }
+.project .links .muted { font-weight: 400; font-size: 14px; color: color-mix(in srgb, var(--fg) 72%, var(--bg)); }
