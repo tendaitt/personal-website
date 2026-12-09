@@ -180,6 +180,69 @@ body.has-player { padding-bottom: 120px; }
   .player .now span { -webkit-line-clamp: 1; }
 }
 
+/* Photos: a magazine-style spread. Each row is one height; every photo
+   keeps its shape (flex-grow = its width / height), so nothing is cropped. */
+.spread { display: flex; flex-direction: column; gap: 28px; margin-top: 12px; }
+.spread-row { display: flex; gap: 14px; align-items: flex-start; }
+.spread figure { flex: var(--r) 1 0; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.spread a { display: block; }
+.spread a:hover { opacity: 0.9; }
+.spread img { display: block; width: 100%; height: auto; background: var(--card); }
+.spread figcaption { font-size: 14px; line-height: 1.4; color: color-mix(in srgb, var(--fg) 72%, var(--bg)); }
+@media (max-width: 640px) {
+  .spread { gap: 22px; }
+  .spread-row { flex-direction: column; gap: 22px; }
+  .spread figure { flex: none; width: 100%; }
+}
+
+.lightbox {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: rgba(10, 10, 10, 0.96);
+  color: #ececec;
+}
+.lightbox::backdrop { background: rgba(10, 10, 10, 0.96); }
+.lightbox figure {
+  height: 100%;
+  margin: 0;
+  padding: 56px 64px 24px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.lightbox img { max-width: 100%; max-height: calc(100% - 40px); object-fit: contain; }
+.lightbox figcaption { font-size: 15px; }
+.lightbox button {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+}
+.lightbox button:hover { background: rgba(255, 255, 255, 0.12); }
+.lightbox button:focus-visible { outline: 2px solid currentColor; }
+.lb-close { top: 8px; right: 8px; }
+.lb-prev { left: 8px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 8px; top: 50%; transform: translateY(-50%); }
+@media (max-width: 640px) {
+  .lightbox figure { padding: 56px 12px 24px; }
+  .lb-prev, .lb-next { top: auto; bottom: 8px; transform: none; }
+}
+
 .photo {
   display: block;
   width: 220px;
