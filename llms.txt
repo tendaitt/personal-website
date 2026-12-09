@@ -8,6 +8,7 @@ Available for talks, panels, and podcasts on music, technology, and live events,
 
 - [About](https://www.tendaimudyiwa.com/): bio, background, and interests
 - [Curated playlists](https://www.tendaimudyiwa.com/playlists/): playlists with embedded Spotify players
+- [Things I'm building](https://www.tendaimudyiwa.com/projects/): side projects, starting with Level Up, a guitar practice app
 - [Say hello](https://www.tendaimudyiwa.com/hello/): email, social links, and newsletter
 
 ## Elsewhere

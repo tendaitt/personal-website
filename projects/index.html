@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Things I'm building · Tendai Mudyiwa</title>
+  <meta name="description" content="What Tendai Mudyiwa is building, starting with Level Up, a guitar practice app.">
+  <link rel="canonical" href="https://www.tendaimudyiwa.com/projects/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Things I'm building · Tendai Mudyiwa">
+  <meta property="og:description" content="What Tendai Mudyiwa is building, starting with Level Up, a guitar practice app.">
+  <meta property="og:url" content="https://www.tendaimudyiwa.com/projects/">
+  <meta property="og:image" content="https://www.tendaimudyiwa.com/assets/projects/level-up.jpg">
+  <meta property="og:image:width" content="2080">
+  <meta property="og:image:height" content="1300">
+  <meta property="og:image:alt" content="Two phone screens of a guitar practice app: today's drills with target tempos, and charts of personal records rising over time">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <a class="name" href="/">Tendai Mudyiwa</a>
+      <nav aria-label="Pages">
+        <a href="/">About</a>
+        <a href="/playlists/">Curated playlists</a>
+        <a href="/projects/" aria-current="page">Things I'm building</a>
+        <a href="/hello/">Say hello</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Things I'm building</h1>
+      <p>Side projects, mostly to scratch my own itch.</p>
+
+      <!-- One <article class="project"> per project, newest first.
+           Media: a 16:10 image (2080×1300) in /assets/projects/, or swap the <img>
+           for <video autoplay muted loop playsinline poster="…"> with an .mp4 source. -->
+      <article class="project" id="level-up">
+        <figure>
+          <a href="https://guitar-practice-steel.vercel.app/demo"><img src="/assets/projects/level-up.jpg" width="2080" height="1300" alt="The app's overview on a laptop: today is Melody day, a 20-day streak, recent personal records, and today's drills with their target tempos"></a>
+          <figcaption>Shown with sample practice data.</figcaption>
+        </figure>
+        <h2>Level Up</h2>
+        <p class="tags"><span class="chip">guitar</span> <span class="chip">web app</span> <span class="chip">in progress</span></p>
+        <p>A guitar practice app I'm building for myself, to get where I want to be as a player by the end of 2027.</p>
+        <p>Practice runs on a four-day rotation, like a gym split: Speed, Funk, Melody and Performance. The app always serves the next day in line, so a missed day doesn't break anything. Each drill has a target tempo. After playing it, I tap Clean or Missed and the app sets the next target: one BPM up after a clean run, the same after a miss, and 10% down after three misses in a row.</p>
+        <p>It counts a streak of days in a row, but the real measure is personal records, like a lifting log. Each drill's chart shows the highest tempo I've played cleanly, so I can see progress rather than just attendance.</p>
+        <p class="links"><a href="https://guitar-practice-steel.vercel.app/demo">Try the demo</a> <span class="muted">(ten weeks of sample data; nothing you log is saved)</span></p>
+        <p class="meta">Built with React and TypeScript. Next up: syncing through Google Sheets, and listening through the mic to check note finding.</p>
+      </article>
+    </main>
+  </div>
+  <script data-goatcounter="https://tendaimudyiwa.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
