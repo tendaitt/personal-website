@@ -6,7 +6,7 @@ Personal site of Tendai Mudyiwa. Plain HTML and CSS, hosted on GitHub Pages.
 
 - `index.html`: About (the landing page)
 - `playlists/index.html`: Curated playlists (served at `/playlists/`)
-- `projects/index.html`: Projects (served at `/projects/`). Add a project by copying an `<article class="project">` block; images go in `assets/projects/` at 2080×1300.
+- `projects/index.html`: Things I'm building (served at `/projects/`). Add a project by copying an `<article class="project">` block; images go in `assets/projects/` at 2080×1300.
 - `hello/index.html`: Say hello (served at `/hello/`)
 
 ## Publishing
