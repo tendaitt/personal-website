@@ -190,3 +190,21 @@ body.has-player { padding-bottom: 120px; }
   object-position: 50% 35%;
   margin-bottom: 12px;
 }
+
+/* Projects: one article per project, media first, then the write-up. */
+.project { display: flex; flex-direction: column; gap: 14px; padding-top: 12px; }
+.project + .project { border-top: 1px solid var(--line); padding-top: 40px; }
+.project figure { margin: 0 0 6px; display: flex; flex-direction: column; gap: 8px; }
+.project img, .project video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 12px;
+  background: var(--card);
+}
+.project figcaption { font-size: 14px; color: color-mix(in srgb, var(--fg) 72%, var(--bg)); }
+.project h2 { margin: 0; font-size: 24px; line-height: 1.25; }
+.project p { margin: 0; }
+.project .tags { display: flex; flex-wrap: wrap; gap: 8px; }
