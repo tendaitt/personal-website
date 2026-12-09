@@ -1,0 +1,9 @@
+[
+  {"id": "new-york-2026", "place": "New York", "year": 2026, "alt": "Central Park in autumn: orange trees in front of Midtown skyscrapers, a cyclist and a runner on the path", "w": 339, "h": 508},
+  {"id": "lucerne-2021", "place": "Lucerne", "year": 2021, "alt": "The Jesuit Church in Lucerne with its two onion domes, reflected in the clear turquoise river under a footbridge", "w": 725, "h": 1086},
+  {"id": "paris-2021", "place": "Paris", "year": 2021, "alt": "Pink sunflowers in sharp focus, with the Eiffel Tower blurred behind them", "w": 724, "h": 1086},
+  {"id": "haarlem", "place": "Haarlem", "year": null, "alt": "A narrow street of brick houses leading to the Grote Kerk's tower, with a cyclist riding toward it", "w": 1329, "h": 2000},
+  {"id": "croatia-2024", "place": "Croatia", "year": 2024, "alt": "A white Jadrolinija ferry crossing a dark blue sea behind a marina full of sailboat masts", "w": 724, "h": 1086},
+  {"id": "prague-2025", "place": "Prague", "year": 2025, "alt": "Looking down a cobbled street lined with parked cars and pastel apartment blocks with red roofs", "w": 724, "h": 1086},
+  {"id": "algarve-2025", "place": "Algarve", "year": 2025, "alt": "Golden limestone cliffs rising from a deep blue sea, with a small boat in the distance", "w": 724, "h": 1086}
+]

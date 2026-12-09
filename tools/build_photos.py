@@ -4,6 +4,7 @@
 Add a photo (resizes it for the web and strips its metadata, including any
 GPS location, then adds it to the end of photos.json):
     python3 tools/build_photos.py add path/to/photo.jpg --place "Amsterdam" --year 2024 --alt "What the photo shows"
+    (--year is optional; without it the caption shows just the place.)
 
 Build the page from photos.json:
     python3 tools/build_photos.py build
@@ -45,7 +46,7 @@ def add(args):
     from PIL import Image, ImageOps
 
     entries = load()
-    base = slugify(f"{args.place}-{args.year}")
+    base = slugify(f"{args.place}-{args.year or ''}")
     taken = {e["id"] for e in entries}
     pid, n = base, 2
     while pid in taken:
@@ -87,12 +88,20 @@ def rows(entries):
     return out
 
 
+def width_of(path):
+    from PIL import Image
+
+    with Image.open(path) as img:
+        return img.size[0]
+
+
 def figure(e, index):
     ratio = e["w"] / e["h"]
-    caption = f'{html.escape(e["place"])}, {e["year"]}'
+    caption = html.escape(e["place"]) + (f', {e["year"]}' if e.get("year") else "")
     small, large = f'/assets/photos/{e["id"]}-small.jpg', f'/assets/photos/{e["id"]}-large.jpg'
+    sw, lw = (width_of(ASSETS / f'{e["id"]}-{n}.jpg') for n in ("small", "large"))
     return f"""          <figure style="--r: {ratio:.4f}">
-            <a href="{large}" data-index="{index}"><img src="{small}" srcset="{small} 900w, {large} 2000w" sizes="(max-width: 640px) 100vw, 60vw" width="{e["w"]}" height="{e["h"]}" alt="{html.escape(e["alt"])}" loading="{"eager" if index == 0 else "lazy"}"></a>
+            <a href="{large}" data-index="{index}"><img src="{small}" srcset="{small} {sw}w, {large} {lw}w" sizes="(max-width: 640px) 100vw, 60vw" width="{e["w"]}" height="{e["h"]}" alt="{html.escape(e["alt"])}" loading="{"eager" if index == 0 else "lazy"}"></a>
             <figcaption>{caption}</figcaption>
           </figure>"""
 
@@ -151,7 +160,7 @@ TEMPLATE = """<!doctype html>
 
     <main>
       <h1>Photos</h1>
-      <p>Street photography from more than a decade of walking around cities.</p>
+      <p>Street and travel photography from more than a decade with a camera.</p>
 
       <div class="spread">
 {rows}
@@ -222,7 +231,7 @@ def main():
     a = sub.add_parser("add", help="add a photo")
     a.add_argument("file")
     a.add_argument("--place", required=True)
-    a.add_argument("--year", type=int, required=True)
+    a.add_argument("--year", type=int, help="leave out if you're not sure")
     a.add_argument("--alt", required=True, help="a short description of the photo, for screen readers")
     a.set_defaults(run=add)
     b = sub.add_parser("build", help="build photos/index.html")

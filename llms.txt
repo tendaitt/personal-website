@@ -10,6 +10,7 @@ Available for talks, panels, and podcasts on music, technology, and live events,
 - [Curated playlists](https://www.tendaimudyiwa.com/playlists/): playlists with embedded Spotify players
 - [Things I'm building](https://www.tendaimudyiwa.com/projects/): side projects, starting with Level Up, a guitar practice app
 - [Notes](https://www.tendaimudyiwa.com/notes/): short notes on building valuable products in the age of AI
+- [Photos](https://www.tendaimudyiwa.com/photos/): street and travel photography
 - [Say hello](https://www.tendaimudyiwa.com/hello/): email, social links, and newsletter
 
 ## Elsewhere
