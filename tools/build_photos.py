@@ -143,6 +143,7 @@ TEMPLATE = """<!doctype html>
         <a href="/">About</a>
         <a href="/playlists/">Curated playlists</a>
         <a href="/projects/">Things I'm building</a>
+        <a href="/notes/">Notes</a>
         <a href="/photos/" aria-current="page">Photos</a>
         <a href="/hello/">Say hello</a>
       </nav>

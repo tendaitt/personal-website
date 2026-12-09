@@ -140,6 +140,7 @@ TEMPLATE = """<!doctype html>
       <nav aria-label="Pages">
         <a href="/">About</a>
         <a href="/playlists/" aria-current="page">Curated playlists</a>
+        <a href="/notes/">Notes</a>
         <a href="/hello/">Say hello</a>
       </nav>
     </header>

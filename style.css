@@ -243,6 +243,19 @@ body.has-player { padding-bottom: 120px; }
   .lb-prev, .lb-next { top: auto; bottom: 8px; transform: none; }
 }
 
+/* Substack signup box. Substack draws it on a white background, so it
+   keeps a light color scheme in dark mode too. */
+.subscribe iframe {
+  color-scheme: light;
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: 320px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #ffffff;
+}
+
 .photo {
   display: block;
   width: 220px;
