@@ -46,13 +46,17 @@
            for <video autoplay muted loop playsinline poster="…"> with an .mp4 source. -->
       <article class="project" id="level-up">
         <figure>
-          <a href="https://guitar-practice-steel.vercel.app/demo"><img src="/assets/projects/level-up.jpg" width="2080" height="1300" alt="The app's overview on a laptop: today is Melody day, a 20-day streak, recent personal records, and today's drills with their target tempos"></a>
+          <video src="/assets/projects/level-up.mp4" poster="/assets/projects/level-up.jpg" width="1280" height="800" autoplay muted loop playsinline aria-label="A 15-second walkthrough: picking Funk day, logging a miss and a clean run, the New PR screen, the session summary, and the Progress charts"></video>
           <figcaption>Shown with sample practice data.</figcaption>
         </figure>
+        <script>
+          // Respect reduced motion: show the still frame instead of playing.
+          if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('.project video').forEach((v) => { v.removeAttribute('autoplay'); v.pause() })
+        </script>
         <h2>Level Up</h2>
         <p class="tags"><span class="chip">guitar</span> <span class="chip">web app</span> <span class="chip">in progress</span></p>
         <p>A guitar practice app I'm building for myself, to get where I want to be as a player by the end of 2027.</p>
-        <p>Practice runs on a four-day rotation, like a gym split: Speed, Funk, Melody and Performance. The app always serves the next day in line, so a missed day doesn't break anything. Each drill has a target tempo. After playing it, I tap Clean or Missed and the app sets the next target: one BPM up after a clean run, the same after a miss, and 10% down after three misses in a row.</p>
+        <p>Practice runs on a four-day rotation, like a gym split: Speed, Funk, Melody and Performance. The app suggests the next day in line, and I can switch to any of them; a skipped day stays suggested, so a missed day doesn't break anything. Each drill has a target tempo. After playing it, I tap Clean or Missed and the app sets the next target: one BPM up after a clean run, the same after a miss, and 10% down after three misses in a row.</p>
         <p>It counts a streak of days in a row, but the real measure is personal records, like a lifting log. Each drill's chart shows the highest tempo I've played cleanly, so I can see progress rather than just attendance.</p>
         <p class="links"><a href="https://guitar-practice-steel.vercel.app/demo">Try the demo</a> <span class="muted">(ten weeks of sample data; nothing you log is saved)</span></p>
         <p class="meta">Built with React and TypeScript. Next up: syncing through Google Sheets, and listening through the mic to check note finding.</p>
