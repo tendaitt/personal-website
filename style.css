@@ -288,3 +288,16 @@ body.has-player { padding-bottom: 120px; }
 .project figure a:hover img { opacity: 0.9; }
 .project .links { font-weight: 600; }
 .project .links .muted { font-weight: 400; font-size: 14px; color: color-mix(in srgb, var(--fg) 72%, var(--bg)); }
+
+/* Footer: Say hello on every page */
+.site-footer {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+.site-footer .say-hello { font-weight: 700; font-size: 18px; }
