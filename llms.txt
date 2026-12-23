@@ -1,12 +1,12 @@
 # Tendai Mudyiwa
 
-> Tendai Mudyiwa is a product manager, engineer, and writer working where technology, music, creativity, and business meet. Product manager at TicketSwap since 2025, focused on helping event organisers in live events. Previously a backend engineer for four years, starting at Morgan Stanley in New York. Studied mathematics and computer science. Has lived and worked in Zimbabwe, the US, Hong Kong, and the Netherlands.
+> Tendai Mudyiwa loves music: how it's made, why certain songs stick with us, and the stories behind them. Shares a weekly YouTube video on how music is made, the stories behind songs, and learning to make music. Has dabbled in production and has been self-teaching lead guitar for three years. Builds software products by day, with a background in engineering.
 
-Available for talks, panels, and podcasts on music, technology, and live events, and for writing on the same topics. Contact: hello@tendaimudyiwa.com
+Open to talking music, podcast guest spots, and speaking on stage. Contact: hello@tendaimudyiwa.com
 
 ## Pages
 
-- [About](https://www.tendaimudyiwa.com/): bio, background, and interests
+- [About](https://www.tendaimudyiwa.com/): bio and what Tendai makes
 - [Curated playlists](https://www.tendaimudyiwa.com/playlists/): playlists with embedded Spotify players
 - [Say hello](https://www.tendaimudyiwa.com/hello/): email and social links
 
