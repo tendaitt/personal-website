@@ -166,7 +166,7 @@ TEMPLATE = """<!doctype html>
     </main>
     <footer class="site-footer">
       <a class="say-hello" href="/hello/">Say hello →</a>
-      <span class="social"><a href="https://www.youtube.com/@NotesOnCreating" rel="me">YouTube</a> · <a href="https://www.linkedin.com/in/tendaimudyiwa/" rel="me">LinkedIn</a> · <a href="https://www.threads.com/@tendai.notes" rel="me">Threads</a></span>
+      <span class="social"><a href="https://www.youtube.com/@NotesOnCreating" rel="me">YouTube</a> · <a href="https://www.linkedin.com/in/tendaimudyiwa/" rel="me">LinkedIn</a> · <a href="https://www.threads.com/@tendai.notes" rel="me">Threads</a> · <a href="https://www.instagram.com/tendai.notes/" rel="me">Instagram</a></span>
     </footer>
   </div>
 
